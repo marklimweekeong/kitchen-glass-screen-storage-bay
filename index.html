@@ -111,7 +111,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <header>
 <p class="eyebrow">Brief for glaziers · 3D model</p>
 <h1>Kitchen glass screen: storage bay version</h1>
-<p class="lede">We want slim black-framed glass to close off our open kitchen while we cook, so cooking smells stay out of the living room, and to put the glass away when we're not cooking. In this version all the glass slides away into a storage bay in part of the display cabinet, so the counter is completely clear. The front of the bay can be fixed glass or timber, and the glass at the end of the counter can be two leaves or one. You can switch between them in the model.</p>
+<p class="lede">We want slim black-framed glass to close off our open kitchen while we cook, so cooking smells stay out of the living room, and to put the glass away when we're not cooking. In this version all the glass slides away into a storage bay in part of the display cabinet, so the counter is completely clear. The front of the bay can be timber or fixed glass, and the glass at the end of the counter can be two leaves or one. You can switch between them in the model.</p>
 <p class="note"><i class="ti ti-info-circle" aria-hidden="true"></i><span>Renovation has not started. The fridge, tall unit and cabinets can still move to suit this.</span></p>
 <nav class="toc" aria-label="On this page"><a href="#model">3D model</a><a href="#how">How it works</a><a href="#compare">Two leaves or one</a><a href="#changes">What changed</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a><a href="#back">What we need back</a></nav>
 </header>
@@ -137,7 +137,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <div class="dirhead"><span class="lbl2" id="dirLabel">Steps to put away</span></div>
 <ol class="steps" id="steps"></ol>
 <p class="hint"><span class="dot" aria-hidden="true"></span><span>Orange dot: where your hand goes. Drag to rotate, pinch or scroll to zoom.</span></p>
-<div class="opt"><span class="lbl2">Front of the storage bay</span><div class="mini seg2" role="group" aria-label="Front of the storage bay"><button data-front="glass" aria-pressed="true">Fixed glass</button><button data-front="wood" aria-pressed="false">Timber</button></div><p class="optnote" id="frontNote"></p></div>
+<div class="opt"><span class="lbl2">Front of the storage bay</span><div class="mini seg2" role="group" aria-label="Front of the storage bay"><button data-front="wood" aria-pressed="true">Timber</button><button data-front="glass" aria-pressed="false">Fixed glass</button></div><p class="optnote" id="frontNote"></p></div>
 <div class="opt"><span class="lbl2">Glass at the counter end</span><div class="mini seg2" role="group" aria-label="Glass at the end of the counter"><button data-leaf="two" aria-pressed="true">Two leaves</button><button data-leaf="one" aria-pressed="false">One leaf</button></div><p class="optnote" id="leafNote"></p></div>
 <div class="opt"><span class="lbl2">Walkway door parks</span><div class="mini seg2" role="group" aria-label="Where the walkway door parks"><button data-p="open" aria-pressed="true">In the open</button><button data-p="pocket" aria-pressed="false">In a timber pocket</button></div><p class="optnote" id="parkNote"></p></div>
 </div>
@@ -278,7 +278,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 const stage=document.getElementById('stage');
 if(typeof THREE==='undefined'){document.getElementById('loading').textContent='The 3D model could not load. Please check your connection and reload.';return;}
 let Wd=stage.clientWidth,Ht=stage.clientHeight;
-const st={t:0,target:null,dir:1,leaf:'two',park:'open',front:'glass'};
+const st={t:0,target:null,dir:1,leaf:'two',park:'open',front:'wood'};
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,Wd/Ht,5,5000);
 let ren;try{ren=new THREE.WebGLRenderer({antialias:true,alpha:true});}catch(e){document.getElementById('loading').textContent='3D is not supported on this device.';return;}
 ren.setPixelRatio(Math.min(2,window.devicePixelRatio||1));ren.setSize(Wd,Ht);stage.insertBefore(ren.domElement,stage.firstChild);
@@ -405,7 +405,7 @@ document.getElementById('bOut').onclick=()=>{if(st.t<=0)st.t=1;if(st.dir!==-1)st
 function bounds(){return[0,...PH.map(p=>p[1])];}
 document.getElementById('bNext').onclick=()=>{const nb=bounds().find(x=>x>st.t+1e-3);if(nb!==undefined){if(st.dir!==1)stepsKey='';st.dir=1;st.target=nb;}};
 document.getElementById('bPrev').onclick=()=>{const nb=bounds().slice().reverse().find(x=>x<st.t-1e-3);if(nb!==undefined){if(st.dir!==-1)stepsKey='';st.dir=-1;st.target=nb;}};
-fit();setView('sofa');setFront('glass');setLeaf('two');setPark('open');document.getElementById('loading').remove();
+fit();setView('sofa');setFront('wood');setLeaf('two');setPark('open');document.getElementById('loading').remove();
 let clock=0,last=performance.now();
 function loop(now){requestAnimationFrame(loop);now=now||performance.now();const dt=Math.min(0.25,Math.max(0,(now-last)/1000));last=now;clock+=dt*3.6;
 if(st.target!==null){const sp=0.2*dt;if(Math.abs(st.target-st.t)<=sp){st.t=st.target;st.target=null;}else st.t+=Math.sign(st.target-st.t)*sp;update();}
