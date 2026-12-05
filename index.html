@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kitchen glass screen · Storage bay version</title>
-<meta name="description" content="A version of our kitchen glass screen that stores all the glass behind a fixed panel in half of the display cabinet. Interactive 3D model, sizes and questions for glaziers.">
+<meta name="description" content="A version of our kitchen glass screen that stores all the glass in a bay in part of the display cabinet, behind fixed glass or timber. Interactive 3D model, sizes and questions for glaziers.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='26' height='20' rx='3' fill='%231c1c1e'/%3E%3Crect x='7' y='10' width='8' height='12' fill='%23a9d8ea'/%3E%3Crect x='17' y='10' width='8' height='12' fill='%23a9d8ea'/%3E%3C/svg%3E">
 <meta property="og:title" content="Kitchen glass screen · Storage bay version">
-<meta property="og:description" content="All the glass stacks behind a fixed panel in half of the display cabinet. 3D model, sizes and our questions for glaziers.">
+<meta property="og:description" content="All the glass stacks in a bay in part of the display cabinet, behind fixed glass or timber. 3D model, sizes and our questions for glaziers.">
 <meta property="og:image" content="https://marklimweekeong.github.io/kitchen-glass-screen-storage-bay/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#fbfaf8">
@@ -111,7 +111,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <header>
 <p class="eyebrow">Brief for glaziers · 3D model</p>
 <h1>Kitchen glass screen: storage bay version</h1>
-<p class="lede">We want slim black-framed glass to close off our open kitchen while we cook, so cooking smells stay out of the living room, and to put the glass away when we're not cooking. In this version all the glass slides away behind a fixed panel in part of the display cabinet, so the counter is completely clear. There are two versions of the glass at the end of the counter, two leaves or one, and you can switch between them in the model.</p>
+<p class="lede">We want slim black-framed glass to close off our open kitchen while we cook, so cooking smells stay out of the living room, and to put the glass away when we're not cooking. In this version all the glass slides away into a storage bay in part of the display cabinet, so the counter is completely clear. The front of the bay can be fixed glass or timber, and the glass at the end of the counter can be two leaves or one. You can switch between them in the model.</p>
 <p class="note"><i class="ti ti-info-circle" aria-hidden="true"></i><span>Renovation has not started. The fridge, tall unit and cabinets can still move to suit this.</span></p>
 <nav class="toc" aria-label="On this page"><a href="#model">3D model</a><a href="#how">How it works</a><a href="#compare">Two leaves or one</a><a href="#changes">What changed</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a><a href="#back">What we need back</a></nav>
 </header>
@@ -137,6 +137,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <div class="dirhead"><span class="lbl2" id="dirLabel">Steps to put away</span></div>
 <ol class="steps" id="steps"></ol>
 <p class="hint"><span class="dot" aria-hidden="true"></span><span>Orange dot: where your hand goes. Drag to rotate, pinch or scroll to zoom.</span></p>
+<div class="opt"><span class="lbl2">Front of the storage bay</span><div class="mini seg2" role="group" aria-label="Front of the storage bay"><button data-front="glass" aria-pressed="true">Fixed glass</button><button data-front="wood" aria-pressed="false">Timber</button></div><p class="optnote" id="frontNote"></p></div>
 <div class="opt"><span class="lbl2">Glass at the counter end</span><div class="mini seg2" role="group" aria-label="Glass at the end of the counter"><button data-leaf="two" aria-pressed="true">Two leaves</button><button data-leaf="one" aria-pressed="false">One leaf</button></div><p class="optnote" id="leafNote"></p></div>
 <div class="opt"><span class="lbl2">Walkway door parks</span><div class="mini seg2" role="group" aria-label="Where the walkway door parks"><button data-p="open" aria-pressed="true">In the open</button><button data-p="pocket" aria-pressed="false">In a timber pocket</button></div><p class="optnote" id="parkNote"></p></div>
 </div>
@@ -156,7 +157,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <tr><td>End glass</td><td>2 leaves, 41 × 144 cm, fold like a book</td><td>1 leaf, 82 × 144 cm, one fold</td></tr>
 <tr><td>Storage bay</td><td>about 67 cm, half the old cabinet</td><td>about 85 cm</td></tr>
 <tr><td>Display cabinet</td><td>about 67 cm</td><td>about 50 cm</td></tr>
-<tr><td>Fixed panel</td><td>68 × 146 cm</td><td>85 × 146 cm</td></tr>
+<tr><td>Fixed front of the bay, glass or timber</td><td>68 × 146 cm</td><td>85 × 146 cm</td></tr>
 <tr><td>Tracks</td><td>about 2.8 m</td><td>about 3.0 m</td></tr>
 <tr><td>Hanging off the last panel</td><td>about 30 kg, in two leaves</td><td>about 27 kg, in one leaf</td></tr>
 <tr><td>Gaps to seal</td><td>One more, between the two leaves</td><td>One fewer</td></tr>
@@ -167,8 +168,8 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <section class="card" id="changes">
 <h2>What changed from the earlier ideas</h2>
 <ul class="list">
-<li><b>The fixed glass moves off the counter.</b> An earlier sketch fixed the first panel on the counter, next to the display cabinet, with the other panels stacking behind it. That panel would block the end of the counter for good. Here the fixed panel stands in front of part of the display cabinet instead, so the whole counter is clear when the glass is away.</li>
-<li><b>Part of the display cabinet becomes a storage bay.</b> The part next to the peninsula has no shelves. It only holds the stacked glass, behind the fixed panel. With two end leaves the bay is half the cabinet and the display cabinet keeps about 67 cm. With one end leaf the bay is about 85 cm and the display cabinet keeps about 50 cm.</li>
+<li><b>The fixed glass moves off the counter.</b> An earlier sketch fixed the first panel on the counter, next to the display cabinet, with the other panels stacking behind it. That panel would block the end of the counter for good. Here a fixed front, glass or timber, stands in front of part of the display cabinet instead, and the panels stack behind it, so the whole counter is clear when the glass is away.</li>
+<li><b>Part of the display cabinet becomes a storage bay.</b> The part next to the peninsula has no shelves. It only holds the stacked glass, behind its fixed front. With two end leaves the bay is half the cabinet and the display cabinet keeps about 67 cm. With one end leaf the bay is about 85 cm and the display cabinet keeps about 50 cm.</li>
 <li><b>One walkway door instead of three side panels.</b> A single floor-to-ceiling door, 91 cm wide, closes the walkway and slides back beside the fridge.</li>
 <li><b>The glass over the end of the counter folds out.</b> It is hinged to the last sliding panel. To close the kitchen, pull all the panels out along the counter, fold the end glass out, then slide the door across.</li>
 </ul>
@@ -193,7 +194,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <tr><td>Peninsula depth</td><td>0.98 m</td><td>0.58 m cabinets on the kitchen side plus a 0.39 m bar overhang on the living side. The end glass spans about 0.82 m of it, from the panel line to the back of the counter</td></tr>
 <tr><td>Counter height</td><td>about 0.9 m</td><td>Sintered stone top</td></tr>
 <tr><td>Underside of beam</td><td>about 2.4 m</td><td>To confirm on site. Glass over the counter about 1.45 m tall</td></tr>
-<tr><td>Storage bay</td><td>about 0.67 m (two leaves) or 0.85 m (one leaf) wide × 0.39 m deep</td><td>The part of the old 1.35 m display cabinet next to the peninsula. Fixed glass in front, the stacked glass behind, open on the peninsula side</td></tr>
+<tr><td>Storage bay</td><td>about 0.67 m (two leaves) or 0.85 m (one leaf) wide × 0.39 m deep</td><td>The part of the old 1.35 m display cabinet next to the peninsula. Fixed glass or timber in front, the stacked glass behind, open on the peninsula side</td></tr>
 <tr><td>Display cabinet</td><td>about 0.67 m (two leaves) or 0.50 m (one leaf) wide × 0.39 m deep</td><td>The rest, at the far end, with its own glass door</td></tr>
 <tr><td>Tracks</td><td>about 2.8 m (two leaves) or 3.0 m (one leaf)</td><td>From the far side of the storage bay to the end of the peninsula</td></tr>
 <tr><td>Walkway, peninsula to fridge</td><td>0.91 m</td><td>One floor-to-ceiling door</td></tr>
@@ -206,8 +207,8 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <div class="tw"><table class="t3">
 <thead><tr><th>Panel</th><th>Size (W × H)</th><th>Weight</th></tr></thead>
 <tbody>
-<tr><td>Fixed panel over the storage bay, two-leaf version, 1 off</td><td>68 × 146 cm</td><td>about 23 kg</td></tr>
-<tr><td>Fixed panel over the storage bay, one-leaf version, 1 off</td><td>85 × 146 cm</td><td>about 28 kg</td></tr>
+<tr><td>Fixed glass over the storage bay (glass front only), two-leaf version, 1 off</td><td>68 × 146 cm</td><td>about 23 kg</td></tr>
+<tr><td>Fixed glass over the storage bay (glass front only), one-leaf version, 1 off</td><td>85 × 146 cm</td><td>about 28 kg</td></tr>
 <tr><td>Sliding panels along the peninsula, 4 off</td><td>56 × 144 cm</td><td>about 20 kg each</td></tr>
 <tr><td>End leaves, two-leaf version, 2 off</td><td>41 × 144 cm</td><td>about 15 kg each</td></tr>
 <tr><td>End leaf, one-leaf version, 1 off</td><td>82 × 144 cm</td><td>about 27 kg</td></tr>
@@ -221,7 +222,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <p class="sub">If any part isn't workable, tell us why and what you would do instead.</p>
 <h3>Track and fixing</h3>
 <ol class="qs">
-<li>Can you make a telescopic sliding screen: one fixed panel and four sliding panels on four tracks, where pushing the last panel picks up the others? What is the most panels your system can stack?</li>
+<li>Can you make a telescopic sliding screen: four sliding panels on four tracks, where pushing the last panel picks up the others, stacking behind a fixed front? The front would be either a fixed glass panel from you or a timber panel from our carpenter. What is the most panels your system can stack?</li>
 <li>How wide are four tracks side by side, about 2.8 to 3.0 m long? Can they be screwed to the underside of the concrete beam, with no hacking or chasing, and hidden behind a cover strip?</li>
 <li>If the beam is narrower than the tracks, or not where we think, what is your fallback? For example a slim bulkhead, or a surface track with a cover.</li>
 <li>There is probably no beam over the walkway and the corridor beside the fridge. How would you hang the walkway door's track there?</li>
@@ -235,7 +236,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 </ol>
 <h3>Sealing and finish</h3>
 <ol class="qs" start="9">
-<li>How well does this keep cooking smells in? Where are the gaps (fixed panel to first panel, between the sliding panels, at the hinge, where the end glass meets the door), and which seals do you use?</li>
+<li>How well does this keep cooking smells in? Where are the gaps (fixed front to first panel, between the sliding panels, at the hinge, where the end glass meets the door), and which seals do you use?</li>
 <li>How slim can the black frames be? What does fluted glass add to the price?</li>
 </ol>
 </section>
@@ -259,7 +260,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 <ul class="list">
 <li>The beam: its exact position over the peninsula edge, its width and depth, and whether four tracks and a cover strip fit under it.</li>
 <li>The heights: counter, underside of the beam, and ceiling over the walkway.</li>
-<li>Carpentry for the storage bay: no shelves, open on the peninsula side, lined in the same wood as the kitchen, with its floor level with the countertop.</li>
+<li>Carpentry for the storage bay: no shelves, open on the peninsula side, lined in the same wood as the kitchen, with its floor level with the countertop. If we choose a timber front, the carpenter makes that too.</li>
 <li>Two leaves or one: the display cabinet at about 67 cm or 50 cm wide, with one glass door.</li>
 <li>Whether the ceiling over the walkway and beside the fridge can carry the door's track, or needs a slim bulkhead.</li>
 <li>Whether the door parks in the open, or in a timber pocket that runs about 30 cm past the fridge.</li>
@@ -277,7 +278,7 @@ table.t3 td:last-child{white-space:normal;color:var(--ink2)}table.t3 td:first-ch
 const stage=document.getElementById('stage');
 if(typeof THREE==='undefined'){document.getElementById('loading').textContent='The 3D model could not load. Please check your connection and reload.';return;}
 let Wd=stage.clientWidth,Ht=stage.clientHeight;
-const st={t:0,target:null,dir:1,leaf:'two',park:'open'};
+const st={t:0,target:null,dir:1,leaf:'two',park:'open',front:'glass'};
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,Wd/Ht,5,5000);
 let ren;try{ren=new THREE.WebGLRenderer({antialias:true,alpha:true});}catch(e){document.getElementById('loading').textContent='3D is not supported on this device.';return;}
 ren.setPixelRatio(Math.min(2,window.devicePixelRatio||1));ren.setSize(Wd,Ht);stage.insertBefore(ren.domElement,stage.firstChild);
@@ -297,13 +298,14 @@ scene.background=new THREE.Color(0xf3f1ed);scene.fog=new THREE.Fog(0xf3f1ed,700,
 box(-135,0,0,240,-98,-39,WOOD);                       // laundry / tall unit
 box(-135,0,0,90,-39,0,WOOD);box(-135,0,236,240,-39,0,WOOD);box(-135,-130,90,236,-39,0,WOOD); // base, top, far side
 // The storage bay is 67.5 cm (half) with two end leaves, or 85 cm with one 82 cm leaf; the display cabinet takes the rest.
-const BAY={two:67.5,one:85},LEFT={};
+const BAY={two:67.5,one:85},LEFT={},FRONT={};
 for(const k of['two','one']){const b=BAY[k],g=new THREE.Group();scene.add(g);LEFT[k]=g;
 box(-b-5,-b,90,236,-39,0,WOOD,true,g);                                                     // divider between display cabinet and storage bay
 box(-130,-b-5,90,236,-39,-34,SHELF,false,g);for(const y of[125,160,195])box(-130,-b-5,y,y+2,-34,-2,SHELF,true,g); // display cabinet
 place(panel(125-b,146,g),-130,90,1,0);                                                    // display cabinet door
 box(-b,0,90,92,-39,0,BAYW,true,g);box(-b,0,90,236,-39,-37,BAYW,true,g);                   // storage bay floor (counter height) and lining
-place(panel(b,146,g),-b,90,1,0);                                                          // fixed glass over the bay
+const fg=panel(b,146,g);place(fg,-b,90,1,0);                                              // fixed front of the bay: glass ...
+FRONT[k]={glass:fg,wood:box(-b,0,90,236,-0.3,2.3,WOOD,true,g)};                           // ... or timber
 box(-b-0.5,212,238,243,-15,1,FR,false,g);}                                                // four tracks + fixed head
 box(0,210,0,88,-98,-40,WOOD);box(206,210,0,88,-40,0,WOOD);box(0,210,88,92,-98,2,STONE);   // peninsula
 box(-135,146,0,88,-253,-195,WOOD);box(-135,146,88,92,-253,-193,STONE);                     // hob counter
@@ -336,11 +338,12 @@ const PH=[[0,.2],[.2,.4],[.4,1]];
 function stepText(i,out){const two=st.leaf=='two',pk=st.park=='pocket';
 if(i==0)return out?(pk?'Pull the walkway door out of its timber pocket, across to the peninsula. The kitchen is closed.':'Slide the walkway door across to the peninsula. The kitchen is closed.'):(pk?'Slide the walkway door back into its timber pocket beside the fridge.':'Slide the walkway door back beside the fridge.');
 if(i==1)return out?(two?'Unfold the two end leaves to close the end of the counter.':'Swing the end leaf out to close the end of the counter.'):(two?'Fold the two end leaves in, flat behind the last panel.':'Swing the end leaf in, flat behind the last panel.');
-return out?'Pull the last panel out of the storage bay along the counter. The other panels follow it out one by one.':'Push the last panel towards the display cabinet. It picks up the other panels on the way, and they all slide into the storage bay behind the fixed glass.';}
-function facts(){const two=st.leaf=='two',pk=st.park=='pocket';return[
-['Stored',(two?'All the glass stacks in the 67 cm storage bay, behind the fixed panel: four sliding panels and the two folded end leaves, about 20 cm deep.':'All the glass stacks in the 85 cm storage bay, behind the fixed panel: four sliding panels and the folded end leaf, about 17 cm deep.')+(pk?' The walkway door slides into a timber pocket beside the fridge.':' The walkway door slides back beside the fridge.')],
-['Hardware','One fixed panel and four sliding panels on four linked tracks under the beam, about '+(two?'2.8':'3.0')+' m long, so the last panel picks up the others. '+(two?'Two end leaves':'One end leaf')+' hinged to the last panel. One track for the walkway door.'],
-['Visible when stored','The fixed glass, with the stacked panels behind it. The counter is clear. '+(two?'The display cabinet is about 67 cm wide.':'The display cabinet is about 50 cm wide.')]];}
+return out?'Pull the last panel out of the storage bay along the counter. The other panels follow it out one by one.':'Push the last panel towards the display cabinet. It picks up the other panels on the way, and they all slide into the storage bay behind the '+(st.front=='wood'?'timber front.':'fixed glass.');}
+function facts(){const two=st.leaf=='two',pk=st.park=='pocket',wood=st.front=='wood',fr=wood?'the timber front':'the fixed glass';return[
+['Stored',(two?'All the glass stacks in the 67 cm storage bay, behind '+fr+': four sliding panels and the two folded end leaves, about 20 cm deep.':'All the glass stacks in the 85 cm storage bay, behind '+fr+': four sliding panels and the folded end leaf, about 17 cm deep.')+(pk?' The walkway door slides into a timber pocket beside the fridge.':' The walkway door slides back beside the fridge.')],
+['Hardware',(wood?'Four sliding panels on four linked tracks under the beam, about ':'One fixed glass panel and four sliding panels on four linked tracks under the beam, about ')+(two?'2.8':'3.0')+' m long, so the last panel picks up the others. '+(two?'Two end leaves':'One end leaf')+' hinged to the last panel. One track for the walkway door.'+(wood?' The timber front is carpentry.':'')],
+['Visible when stored',(wood?'Only the timber front. The glass is out of sight.':'The fixed glass, with the stacked panels behind it.')+' The counter is clear. '+(two?'The display cabinet is about 67 cm wide.':'The display cabinet is about 50 cm wide.')]];}
+const FRONTNOTE={glass:'A fixed glass panel closes the front of the bay. You can see the stacked glass through it.',wood:'A fixed timber panel, in the same wood as the kitchen, closes the front of the bay and hides the stacked glass. The first sliding panel seals against its edge, and there is one less glass panel to buy.'};
 const LEAFNOTE={two:'Two 41 cm leaves fold up like a book behind the last panel. The storage bay and the display cabinet are about 67 cm each.',one:'One 82 cm leaf, so one fold and one less gap to seal. It needs a wider storage bay, about 85 cm, so the display cabinet shrinks to about 50 cm.'};
 const PARKNOTE={open:'The door parks beside the fridge, on show, and takes about 8 cm of the corridor.',pocket:'A slim timber pocket, about 11 cm wide and the same wood as the kitchen, hides the door. The door is 91 cm wide and the fridge is about 64 cm deep, so the pocket runs about 30 cm past the fridge.'};
 
@@ -356,7 +359,7 @@ function lblOn(k){if(showSizes)return false;switch(k){case'dpk':return st.park==
 function curStep(){let k=PH.findIndex(p=>st.dir<0?st.t<=p[1]:st.t<p[1]);return k<0?PH.length-1:k;}
 function update(){const t=st.t,u=PH.map(p=>cl((t-p[0])/(p[1]-p[0]))),two=st.leaf=='two';
 dimG.visible=showSizes;DP.visible=st.park=='pocket';
-for(const k in LEFT){LEFT[k].visible=dimL[k].visible=k==st.leaf;}
+for(const k in LEFT){LEFT[k].visible=dimL[k].visible=k==st.leaf;FRONT[k].glass.visible=st.front=='glass';FRONT[k].wood.visible=st.front=='wood';}
 // walkway door: closed z -98..-189, stored z -189..-280
 const dz=-98-91*u[0];place(D,215,0,dz,Math.PI/2);
 // sliding panels: the last one is pushed; each panel is picked up once the last panel reaches it
@@ -374,7 +377,7 @@ renderSteps();document.getElementById('t').value=Math.round(t*100);}
 
 let stepsKey='';
 function renderSteps(){const n=PH.length,k=curStep(),out=st.dir<0;const order=out?[...PH.keys()].reverse():[...PH.keys()];
-const key=st.dir+'|'+st.leaf+'|'+st.park;const ol=document.getElementById('steps');
+const key=st.dir+'|'+st.leaf+'|'+st.park+'|'+st.front;const ol=document.getElementById('steps');
 if(key!==stepsKey){stepsKey=key;document.getElementById('dirLabel').textContent=out?'Steps to take out':'Steps to put away';ol.innerHTML='';
 order.forEach((idx,i)=>{const li=document.createElement('li');const b=document.createElement('button');b.className='step';b.dataset.idx=idx;b.innerHTML='<span class="n">'+(i+1)+'</span><span class="x"></span>';b.querySelector('.x').textContent=stepText(idx,out);b.onclick=()=>{if(out){st.dir=-1;st.target=PH[idx][0];}else{st.dir=1;st.target=PH[idx][1];}};li.appendChild(b);ol.appendChild(li);});}
 const atEnd=(!out&&st.t>=1-1e-6)||(out&&st.t<=1e-6),atStart=(!out&&st.t<=1e-6)||(out&&st.t>=1-1e-6);
@@ -387,11 +390,13 @@ const views={sofa:[[590,330,450],[40,105,-95]],top:[[50,920,150],[40,100,-110]],
 function setView(v){curView=v;const p=views[v][0],tg=views[v][1],f=Math.max(1,1.25/(Wd/Ht));cam.position.set(tg[0]+(p[0]-tg[0])*f,tg[1]+(p[1]-tg[1])*f,tg[2]+(p[2]-tg[2])*f);ctl.target.set(...tg);ctl.update();document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));}
 function fit(){Wd=stage.clientWidth;Ht=stage.clientHeight;ren.setSize(Wd,Ht);cam.aspect=Wd/Ht;cam.updateProjectionMatrix();}
 window.addEventListener('resize',()=>{fit();setView(curView);});
+function setFront(v){st.front=v;document.querySelectorAll('[data-front]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.front===v));document.getElementById('frontNote').textContent=FRONTNOTE[v];lblEl.bay.textContent=v=='wood'?'Storage bay behind timber':'Storage bay behind fixed glass';stepsKey='';setFacts();update();}
 function setLeaf(v){st.leaf=v;document.querySelectorAll('[data-leaf]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.leaf===v));document.getElementById('leafNote').textContent=LEAFNOTE[v];stepsKey='';setFacts();update();}
 function setPark(p){st.park=p;document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));document.getElementById('parkNote').textContent=PARKNOTE[p];stepsKey='';setFacts();update();}
 function setSizes(on){showSizes=on;document.getElementById('bSizes').setAttribute('aria-pressed',on);document.getElementById('bNames').setAttribute('aria-pressed',!on);update();}
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>setView(b.dataset.v));
 document.querySelectorAll('[data-leaf]').forEach(b=>b.onclick=()=>setLeaf(b.dataset.leaf));
+document.querySelectorAll('[data-front]').forEach(b=>b.onclick=()=>setFront(b.dataset.front));
 document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>setPark(b.dataset.p));
 document.getElementById('bNames').onclick=()=>setSizes(false);document.getElementById('bSizes').onclick=()=>setSizes(true);
 const sl=document.getElementById('t');sl.oninput=()=>{const nt=sl.value/100;if(nt!==st.t){st.dir=nt>st.t?1:-1;stepsKey='';}st.t=nt;st.target=null;update();};
@@ -400,12 +405,12 @@ document.getElementById('bOut').onclick=()=>{if(st.t<=0)st.t=1;if(st.dir!==-1)st
 function bounds(){return[0,...PH.map(p=>p[1])];}
 document.getElementById('bNext').onclick=()=>{const nb=bounds().find(x=>x>st.t+1e-3);if(nb!==undefined){if(st.dir!==1)stepsKey='';st.dir=1;st.target=nb;}};
 document.getElementById('bPrev').onclick=()=>{const nb=bounds().slice().reverse().find(x=>x<st.t-1e-3);if(nb!==undefined){if(st.dir!==-1)stepsKey='';st.dir=-1;st.target=nb;}};
-fit();setView('sofa');setLeaf('two');setPark('open');document.getElementById('loading').remove();
+fit();setView('sofa');setFront('glass');setLeaf('two');setPark('open');document.getElementById('loading').remove();
 let clock=0,last=performance.now();
 function loop(now){requestAnimationFrame(loop);now=now||performance.now();const dt=Math.min(0.25,Math.max(0,(now-last)/1000));last=now;clock+=dt*3.6;
 if(st.target!==null){const sp=0.2*dt;if(Math.abs(st.target-st.t)<=sp){st.t=st.target;st.target=null;}else st.t+=Math.sign(st.target-st.t)*sp;update();}
 hand.scale.setScalar(1+0.18*Math.sin(clock*2));ctl.update();ren.render(scene,cam);placeLabels();}
-window.__dbg={st,update,setLeaf,setPark,setSizes,setView,views};
+window.__dbg={st,update,setFront,setLeaf,setPark,setSizes,setView,views};
 requestAnimationFrame(loop);
 })();
 </script>
